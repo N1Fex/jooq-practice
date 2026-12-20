@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: init-schema
+      author: n1fex
+      changes:
+        - sqlFile:
+            path: changelog/0001-init-schema.sql
+            relativeToChangelogFile: true
